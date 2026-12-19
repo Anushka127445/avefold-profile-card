@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Anushka Rathore — Profile</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      color-scheme: light;
+      --bg: #eef1f9; --card: #fff; --ink: #192139; --muted: #59647a;
+      --line: #e0e5f0; --soft: #f1efff; --accent: #5645cb; --button: #5141c5;
+      --shadow: 0 24px 70px rgba(47, 49, 95, .14);
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #111425; --card: #1b2035; --ink: #f1f2ff; --muted: #b0bad1;
+      --line: #343b54; --soft: #30304e; --accent: #c2b7ff; --button: #6654d7;
+      --shadow: 0 24px 70px rgba(0, 0, 0, .35);
+    }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center;
+      padding: 28px 18px; background: radial-gradient(ellipse at 12% 12%, #8176ed30, transparent 45%),
+      radial-gradient(ellipse at 90% 90%, #40b8cb22, transparent 40%), var(--bg);
+      color: var(--ink); font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+      transition: background-color .3s, color .3s;
+    }
+    button, a { font: inherit; }
+    button { cursor: pointer; }
+    .card { width: min(100%, 660px); overflow: hidden; border-radius: 26px; background: var(--card);
+      border: 1px solid var(--line); box-shadow: var(--shadow); transition: background .3s, border-color .3s, box-shadow .3s; }
+    .cover { height: 174px; position: relative; overflow: hidden; background: linear-gradient(115deg, #342577, #6254ce 55%, #2695ab); }
+    .cover svg { position: absolute; width: 100%; height: 100%; inset: 0; }
+    .theme { position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; padding: 0;
+      border: 1px solid #ffffff65; background: #20204b50; color: white; }
+    .theme svg, .action svg { width: 20px; height: 20px; }
+    .theme svg { flex: none; }
+    .theme .sun, [data-theme="dark"] .moon { display: none; }
+    [data-theme="dark"] .sun { display: block; }
+    .content { padding: 0 36px 34px; position: relative; }
+    .avatar { width: 88px; height: 88px; margin-top: -44px; border: 5px solid var(--card); border-radius: 26px;
+      display: grid; place-items: center; position: relative; background: linear-gradient(145deg, #7464e5, #3d31a0);
+      color: white; font-size: 29px; font-weight: 750; letter-spacing: -2px; transition: border-color .3s; }
+    h1 { margin: 17px 0 4px; font-size: clamp(29px, 6vw, 42px); line-height: 1.12; letter-spacing: -1.8px; }
+    .role { margin: 0; color: var(--muted); font-size: clamp(15px, 3.6vw, 19px); line-height: 1.5; }
+    .section { margin-top: 27px; padding-top: 22px; border-top: 1px solid var(--line); }
+    h2 { margin: 0 0 13px; font-size: 12px; letter-spacing: 1.7px; text-transform: uppercase; color: var(--muted); }
+    .skills { display: flex; flex-wrap: wrap; gap: 9px; list-style: none; padding: 0; margin: 0; }
+    .skills li { padding: 8px 15px; border-radius: 999px; background: var(--soft); color: var(--accent); font-size: 14px; font-weight: 650; }
+    .actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 28px; }
+    .action { min-height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      border-radius: 12px; padding: 10px 19px; font-weight: 650; font-size: 15px; text-decoration: none;
+      transition: transform .18s, background .3s, border-color .3s; }
+    .action:hover, .theme:hover { transform: translateY(-2px); }
+    .action:active, .theme:active { transform: translateY(0); }
+    .primary { background: var(--button); border: 1px solid var(--button); color: white; }
+    .secondary { background: transparent; border: 1px solid var(--line); color: var(--ink); }
+    .feedback { min-height: 20px; margin: 10px 0 0; font-size: 13px; color: var(--accent); overflow-wrap: anywhere; }
+    :focus-visible { outline: 3px solid #8d80ff; outline-offset: 4px; }
+    @media (max-width: 480px) {
+      .cover { height: 140px; }
+      .content { padding: 0 21px 20px; }
+      .avatar { width: 76px; height: 76px; margin-top: -38px; border-radius: 23px; }
+      .actions { flex-direction: column; }
+      .action { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main class="card" aria-labelledby="name">
+    <div class="cover">
+      <svg viewBox="0 0 660 174" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#fff">
+        <g opacity=".18" stroke-width="1.2" transform="translate(465 85) rotate(-24)">
+          <ellipse rx="180" ry="47"/><ellipse rx="180" ry="65"/><ellipse rx="180" ry="83"/>
+          <ellipse rx="180" ry="101"/><ellipse rx="180" ry="119"/><ellipse rx="180" ry="137"/>
+        </g>
+        <g opacity=".35" fill="#fff" stroke="none"><circle cx="78" cy="35" r="2"/><circle cx="156" cy="81" r="2"/>
+          <circle cx="256" cy="30" r="2.5"/><circle cx="343" cy="119" r="2"/><circle cx="561" cy="48" r="3"/></g>
+      </svg>
+      <button class="theme" id="theme" type="button" aria-label="Switch to dark mode" title="Switch theme">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 14A8.5 8.5 0 0 1 10 3.5 8.5 8.5 0 1 0 20.5 14Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg>
+      </button>
+    </div>
+    <div class="content">
+      <div class="avatar" aria-hidden="true">AR</div>
+      <h1 id="name">Anushka Rathore</h1>
+      <p class="role">AI &amp; Data Science / Full-Stack Developer</p>
+      <section class="section" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Technical skills</h2>
+        <ul class="skills"><li>Python</li><li>React.js</li><li>FastAPI</li></ul>
+      </section>
+      <div class="actions">
+        <button class="action primary" id="copy" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+          Copy Email
+        </button>
+        <a class="action secondary" href="https://github.com/Anushka127445" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.7c3.3-.4 6.8-1.6 6.8-7.3A5.7 5.7 0 0 0 19.3 4a5.3 5.3 0 0 0-.1-4S18 0 15 1.8a14 14 0 0 0-7 0C5 0 3.8 0 3.8 0a5.3 5.3 0 0 0-.1 4A5.7 5.7 0 0 0 2.2 8c0 5.7 3.5 6.9 6.8 7.3A3.5 3.5 0 0 0 8 18v4" transform="translate(1 2) scale(.91)"/></svg>
+          GitHub
+        </a>
+      </div>
+      <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+    </div>
+  </main>
+  <script>
+    const root = document.documentElement;
+    const themeButton = document.getElementById('theme');
+    function setTheme(theme) {
+      root.dataset.theme = theme;
+      themeButton.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    }
+    let savedTheme;
+    try { savedTheme = localStorage.getItem('profile-theme'); } catch (_) {}
+    setTheme(savedTheme === 'dark' || savedTheme === 'light' ? savedTheme :
+      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+    themeButton.addEventListener('click', () => {
+      const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      setTheme(theme);
+      try { localStorage.setItem('profile-theme', theme); } catch (_) {}
+    });
+    const email = 'anushka2004rathore@gmail.com';
+    const feedback = document.getElementById('feedback');
+    let feedbackTimer;
+    function fallbackCopy() {
+      const field = document.createElement('textarea');
+      field.value = email;
+      field.style.cssText = 'position:fixed;left:-9999px;top:0';
+      document.body.appendChild(field);
+      field.select();
+      let copied = false;
+      try { copied = document.execCommand('copy'); } finally { field.remove(); }
+      if (!copied) throw new Error('Copy unavailable');
+    }
+    document.getElementById('copy').addEventListener('click', async () => {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          try { await navigator.clipboard.writeText(email); } catch (_) { fallbackCopy(); }
+        } else { fallbackCopy(); }
+        feedback.textContent = 'Copied!';
+      } catch (_) { feedback.textContent = `Copy unavailable. Email: ${email}`; }
+      clearTimeout(feedbackTimer);
+      feedbackTimer = setTimeout(() => { feedback.textContent = ''; }, 3500);
+    });
+  </script>
+</body>
+</html>
